@@ -44,7 +44,7 @@ h1, h2, h3{
 
 /* Hero Section */
 .hero-section {
-    background: url('images/pedro-vs-extinction-vol2-scenario-version3-offset1.png') no-repeat center center/cover;    
+    background: url('images/pedro-vs-extinction-vol3-scenario-version3-offset1.png') no-repeat center center/cover;    
     display: flex; /* Use flexbox */
     flex-direction: row; /* Image left, text right on desktop */
     align-items: center; /* Vertically align items */
